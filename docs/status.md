@@ -1,12 +1,14 @@
 # 当前进度与下一步
 
-更新：2026-11-20（wyz 候选 Transformer 开发集接入复核）。本表反映仓库中可核查的证据，不推断服务器或成员电脑上的未交接工作。路线见 [P0–P10](workflow.md)，运行见 [registry](../experiments/registry.csv)，交接见 [handoffs](handoffs/README.md)。
+更新：2026-11-29（wyz 图案与袖长特征开发试验）。本表反映仓库中可核查的证据，不推断服务器或成员电脑上的未交接工作。路线见 [P0–P10](workflow.md)，运行见 [registry](../experiments/registry.csv)，交接见 [handoffs](handoffs/README.md)。
 
 **wkq 已导入dev人工审核并完成现有模型两种候选条件的评价。** 321组/642条accepted、246张查询图，9组待处理。M1在GT候选选对91.59%；lcy u18000+0.3预测候选下Success@0.5=83.80%、同类关联选择准确率71.50%。B1/B2同清单对照、子组/错误分析和图片级区间见[交接](handoffs/data_eval/reviewed_dev_eval_20261117.md)。135项CPU测试及4项适配检查通过。没有训练或占用GPU，原train/dev/test划分不变；该次模型评价未扩充数据。
 
 **wkq 已发布语言定向增量。** 最终新增149张训练图/298条AI逐图初标，合并包1149图/3296条；独立dev困难集39图/78条待审，原主dev/test不变。142项测试、7122个hash和5908个源mask/裁剪检查通过，wyz弱标注入口实际可读取。没有训练或GPU使用；[交接、路径、审核和下游步骤](handoffs/data_eval/language_targeted_20261117.md)。
 
 11月17日 wyz 已完成两个训练包上的 M1/M2 同预算对照和 B2 开发集选权重，见[结果与交接](handoffs/grounding/spatial_controlled_20261117.md)。
+
+Grounding 已完成图案与袖长的局部特征对照。主 dev 仍为 592/642，按图分组的属性结果和 MHP 草稿复核见[细节特征交接](handoffs/grounding/detail_features_20261129.md)。
 
 ## 1. 阶段状态
 

@@ -1,0 +1,673 @@
+{
+  "run_dir": "/root/autodl-tmp/fashion-grounding/runs/grounding/detail-feature-pilot-20261129-r01",
+  "code_commit": "d4289400d1473fb97cda48b6084d9c810edf1993",
+  "gpu_extraction": [
+    {
+      "role": "grounding",
+      "executed_by": "wyz",
+      "run_id": "detail-feature-gpu-20261129-r01",
+      "status": "completed",
+      "wrapper_pid": 403291,
+      "started_at": "2026-11-29T12:29:42.426510+00:00",
+      "budget_seconds": 660,
+      "output": "/root/autodl-tmp/fashion-grounding/runs/grounding/detail-feature-pilot-20261129-r01",
+      "command": [
+        "/root/autodl-tmp/fashion-grounding/envs/grounding-v1/bin/python",
+        "-u",
+        "scripts/prepare_detail_feature_study.py",
+        "encode",
+        "--plan",
+        "/root/autodl-tmp/fashion-grounding/runs/grounding/detail-feature-pilot-20261129-r01/plan.json",
+        "--release",
+        "configs/grounding_transformer_20261120.json",
+        "--dev",
+        "configs/grounding_transformer_dev_20261120.json",
+        "--output",
+        "/root/autodl-tmp/fashion-grounding/runs/grounding/detail-feature-pilot-20261129-r01/features.npz",
+        "--device",
+        "cuda:0"
+      ],
+      "git_commit": "6a5635843ab8676dd5e4f2a7e1739f6e6c4534e2",
+      "child_pid": 403297,
+      "exit_code": 0,
+      "elapsed_seconds": 61.47164410725236,
+      "finished_at": "2026-11-29T12:30:43.902102+00:00"
+    },
+    {
+      "role": "grounding",
+      "executed_by": "wyz",
+      "run_id": "sleeve-detail-gpu-20261129-r01",
+      "status": "completed",
+      "wrapper_pid": 403530,
+      "started_at": "2026-11-29T12:32:46.786448+00:00",
+      "budget_seconds": 420,
+      "output": "/root/autodl-tmp/fashion-grounding/runs/grounding/detail-feature-pilot-20261129-r01",
+      "command": [
+        "/root/autodl-tmp/fashion-grounding/envs/grounding-v1/bin/python",
+        "-u",
+        "scripts/prepare_detail_feature_study.py",
+        "encode",
+        "--plan",
+        "/root/autodl-tmp/fashion-grounding/runs/grounding/detail-feature-pilot-20261129-r01/sleeve-plan.json",
+        "--release",
+        "configs/grounding_transformer_20261120.json",
+        "--dev",
+        "configs/grounding_transformer_dev_20261120.json",
+        "--output",
+        "/root/autodl-tmp/fashion-grounding/runs/grounding/detail-feature-pilot-20261129-r01/sleeve-features.npz",
+        "--device",
+        "cuda:0"
+      ],
+      "git_commit": "6a5635843ab8676dd5e4f2a7e1739f6e6c4534e2",
+      "child_pid": 403536,
+      "exit_code": 0,
+      "elapsed_seconds": 24.678492058068514,
+      "finished_at": "2026-11-29T12:33:11.468906+00:00"
+    }
+  ],
+  "pattern": {
+    "status": "completed",
+    "plan_sha256": "d54143bbffd57cb1ad472abb9c10fb3c02337b39e74c4f015fecb0f355201737",
+    "features_sha256": "55e430e94d975e2c47787aec313a55a67a17aa955489ed24ef48b9031b065724",
+    "probe_sha256": "593731a87c0c2dfeb3e7b503a09fe181640b31e92f0ebd088ac0040377b5a64e",
+    "selected_mode": "fused",
+    "blend": 16,
+    "counts": {
+      "fit": 1100,
+      "tune": 360,
+      "holdout": 320
+    },
+    "holdout_groups": 318,
+    "task": "pattern",
+    "probes": {
+      "full": {
+        "selected_ridge": 1.0,
+        "tune_accuracy": 0.8916666666666667,
+        "holdout_correct": 280,
+        "holdout_by_attribute": {
+          "317": [
+            55,
+            64
+          ],
+          "322": [
+            53,
+            64
+          ],
+          "323": [
+            59,
+            64
+          ],
+          "325": [
+            59,
+            64
+          ],
+          "328": [
+            54,
+            64
+          ]
+        }
+      },
+      "masked": {
+        "selected_ridge": 0.1,
+        "tune_accuracy": 0.8888888888888888,
+        "holdout_correct": 281,
+        "holdout_by_attribute": {
+          "317": [
+            55,
+            64
+          ],
+          "322": [
+            56,
+            64
+          ],
+          "323": [
+            57,
+            64
+          ],
+          "325": [
+            59,
+            64
+          ],
+          "328": [
+            54,
+            64
+          ]
+        }
+      },
+      "core": {
+        "selected_ridge": 0.1,
+        "tune_accuracy": 0.8888888888888888,
+        "holdout_correct": 273,
+        "holdout_by_attribute": {
+          "317": [
+            55,
+            64
+          ],
+          "322": [
+            57,
+            64
+          ],
+          "323": [
+            56,
+            64
+          ],
+          "325": [
+            54,
+            64
+          ],
+          "328": [
+            51,
+            64
+          ]
+        }
+      },
+      "fused": {
+        "selected_ridge": 1.0,
+        "tune_accuracy": 0.9027777777777778,
+        "holdout_correct": 284,
+        "holdout_by_attribute": {
+          "317": [
+            55,
+            64
+          ],
+          "322": [
+            55,
+            64
+          ],
+          "323": [
+            60,
+            64
+          ],
+          "325": [
+            58,
+            64
+          ],
+          "328": [
+            56,
+            64
+          ]
+        }
+      }
+    },
+    "tune_pair_selection": {
+      "0": {
+        "pairs": 720,
+        "baseline_two_correct": 860,
+        "augmented_two_correct": 860,
+        "baseline_four_correct": 295,
+        "augmented_four_correct": 295
+      },
+      "4": {
+        "pairs": 720,
+        "baseline_two_correct": 860,
+        "augmented_two_correct": 1184,
+        "baseline_four_correct": 295,
+        "augmented_four_correct": 529
+      },
+      "8": {
+        "pairs": 720,
+        "baseline_two_correct": 860,
+        "augmented_two_correct": 1296,
+        "baseline_four_correct": 295,
+        "augmented_four_correct": 617
+      },
+      "16": {
+        "pairs": 720,
+        "baseline_two_correct": 860,
+        "augmented_two_correct": 1361,
+        "baseline_four_correct": 295,
+        "augmented_four_correct": 667
+      }
+    },
+    "cross_image_holdout_pair_diagnostic": {
+      "pairs": 640,
+      "baseline_two_correct": 726,
+      "augmented_two_correct": 1200,
+      "baseline_four_correct": 215,
+      "augmented_four_correct": 589
+    },
+    "box_probe_holdout_pair_diagnostic": {
+      "pairs": 640,
+      "baseline_two_correct": 726,
+      "augmented_two_correct": 1186,
+      "baseline_four_correct": 215,
+      "augmented_four_correct": 578
+    },
+    "box_probe_same_image_diagnostic": {
+      "pairs": 3,
+      "baseline_two_correct": 3,
+      "augmented_two_correct": 6,
+      "baseline_four_correct": 1,
+      "augmented_four_correct": 3
+    },
+    "box_probe_blend": 16,
+    "same_image_holdout_pair_diagnostic": {
+      "pairs": 3,
+      "baseline_two_correct": 3,
+      "augmented_two_correct": 6,
+      "baseline_four_correct": 1,
+      "augmented_four_correct": 3
+    },
+    "reviewed_dev": {
+      "all": {
+        "queries": 642,
+        "images": 246,
+        "before": 592,
+        "after": 592,
+        "changed": 0,
+        "improved": 0,
+        "regressed": 0
+      },
+      "detail_mentions": {
+        "queries": 67,
+        "images": 33,
+        "before": 60,
+        "after": 60,
+        "changed": 0,
+        "improved": 0,
+        "regressed": 0
+      },
+      "detail_mentions_with_same_class_gt": {
+        "queries": 6,
+        "images": 3,
+        "before": 2,
+        "after": 2,
+        "changed": 0,
+        "improved": 0,
+        "regressed": 0
+      },
+      "gated_predicted_candidates": {
+        "queries": 7,
+        "images": 4,
+        "before": 4,
+        "after": 4,
+        "changed": 0,
+        "improved": 0,
+        "regressed": 0
+      }
+    }
+  },
+  "sleeve": {
+    "status": "completed",
+    "plan_sha256": "eea1c236f319cb3b4b7b5cb4cf3aed12243818ca76d52e007620c18ef95cb4cc",
+    "features_sha256": "4a04a4222970c1fc80c91e1f3b5ed80e9392a7babcbc84223bf71020bb2fcae9",
+    "probe_sha256": "ed30d0f07c637eaa066687ff6a4e9e271d8b42ece793d61385081245003026d3",
+    "selected_mode": "fused",
+    "blend": 16,
+    "counts": {
+      "fit": 280,
+      "tune": 76,
+      "holdout": 76
+    },
+    "holdout_groups": 76,
+    "task": "sleeve",
+    "probes": {
+      "full": {
+        "selected_ridge": 10.0,
+        "tune_accuracy": 0.9605263157894737,
+        "holdout_correct": 71,
+        "holdout_by_attribute": {
+          "157": [
+            34,
+            38
+          ],
+          "160": [
+            37,
+            38
+          ]
+        }
+      },
+      "masked": {
+        "selected_ridge": 0.1,
+        "tune_accuracy": 0.9473684210526315,
+        "holdout_correct": 72,
+        "holdout_by_attribute": {
+          "157": [
+            37,
+            38
+          ],
+          "160": [
+            35,
+            38
+          ]
+        }
+      },
+      "core": {
+        "selected_ridge": 0.1,
+        "tune_accuracy": 0.7763157894736842,
+        "holdout_correct": 59,
+        "holdout_by_attribute": {
+          "157": [
+            29,
+            38
+          ],
+          "160": [
+            30,
+            38
+          ]
+        }
+      },
+      "fused": {
+        "selected_ridge": 1.0,
+        "tune_accuracy": 0.9868421052631579,
+        "holdout_correct": 73,
+        "holdout_by_attribute": {
+          "157": [
+            36,
+            38
+          ],
+          "160": [
+            37,
+            38
+          ]
+        }
+      }
+    },
+    "tune_pair_selection": {
+      "0": {
+        "pairs": 34,
+        "baseline_two_correct": 36,
+        "augmented_two_correct": 36,
+        "baseline_four_correct": 12,
+        "augmented_four_correct": 12
+      },
+      "4": {
+        "pairs": 34,
+        "baseline_two_correct": 36,
+        "augmented_two_correct": 54,
+        "baseline_four_correct": 12,
+        "augmented_four_correct": 23
+      },
+      "8": {
+        "pairs": 34,
+        "baseline_two_correct": 36,
+        "augmented_two_correct": 60,
+        "baseline_four_correct": 12,
+        "augmented_four_correct": 28
+      },
+      "16": {
+        "pairs": 34,
+        "baseline_two_correct": 36,
+        "augmented_two_correct": 67,
+        "baseline_four_correct": 12,
+        "augmented_four_correct": 33
+      }
+    },
+    "cross_image_holdout_pair_diagnostic": {
+      "pairs": 33,
+      "baseline_two_correct": 30,
+      "augmented_two_correct": 61,
+      "baseline_four_correct": 7,
+      "augmented_four_correct": 30
+    },
+    "box_probe_holdout_pair_diagnostic": {
+      "pairs": 33,
+      "baseline_two_correct": 30,
+      "augmented_two_correct": 56,
+      "baseline_four_correct": 7,
+      "augmented_four_correct": 27
+    },
+    "box_probe_same_image_diagnostic": {
+      "pairs": 0
+    },
+    "box_probe_blend": 16,
+    "same_image_holdout_pair_diagnostic": {
+      "pairs": 0
+    },
+    "reviewed_dev": {
+      "all": {
+        "queries": 642,
+        "images": 246,
+        "before": 592,
+        "after": 592,
+        "changed": 0,
+        "improved": 0,
+        "regressed": 0
+      },
+      "detail_mentions": {
+        "queries": 72,
+        "images": 36,
+        "before": 70,
+        "after": 70,
+        "changed": 0,
+        "improved": 0,
+        "regressed": 0
+      },
+      "detail_mentions_with_same_class_gt": {
+        "queries": 0,
+        "images": 0,
+        "before": 0,
+        "after": 0,
+        "changed": 0,
+        "improved": 0,
+        "regressed": 0
+      },
+      "gated_predicted_candidates": {
+        "queries": 0,
+        "images": 0,
+        "before": 0,
+        "after": 0,
+        "changed": 0,
+        "improved": 0,
+        "regressed": 0
+      }
+    }
+  },
+  "feature_metadata": {
+    "features.json": {
+      "encoder": {
+        "model_id": "google/siglip2-base-patch16-224",
+        "revision": "75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2",
+        "files": {
+          "config.json": "fe8b5fe6d5734360678fd71c11c21e1ea3364bd8598d34295d9206335973ffd7",
+          "model.safetensors": "612923381c76ec5a9bed335d1c48827e3f2e506ac31b044b63b2031fadee6a0b",
+          "preprocessor_config.json": "9b36b57ebaf20f09bf4c22100ccc21877ea6bfe5aead0c00c59f8af8ccefacfc",
+          "special_tokens_map.json": "baec30ea10906f16adb8c18af7a34023002c1746542612b8b41c9f09e1351351",
+          "tokenizer.json": "cb9140fae3ac5122c972d37adf83e1248471a38147ad76f8215c8872c6fd8322",
+          "tokenizer.model": "61a7b147390c64585d6c3543dd6fc636906c9af3865a5548f27f31aee1d4c8e2",
+          "tokenizer_config.json": "14afe629fe4959b9e0d51e1852b8d9f7ad074f90a1a7125a4fcdd17f06e78fc8"
+        },
+        "processor_class": "SiglipProcessor",
+        "versions": {
+          "transformers": "4.51.3",
+          "tokenizers": "0.21.4",
+          "torch": "2.1.2+cu121",
+          "torchvision": "0.16.2+cu121",
+          "Pillow": "10.2.0",
+          "sentencepiece": "0.2.0",
+          "numpy": "1.26.4"
+        },
+        "dtype": "float32",
+        "attention": "eager",
+        "device": "cuda:0",
+        "max_length": 64,
+        "dimension": 768,
+        "logit_scale": 4.724453449249268,
+        "logit_bias": -16.771724700927734,
+        "padding": "max_length",
+        "truncation": false
+      },
+      "views": [
+        "full",
+        "masked",
+        "core"
+      ],
+      "candidates": 1960,
+      "plan_sha256": "d54143bbffd57cb1ad472abb9c10fb3c02337b39e74c4f015fecb0f355201737",
+      "features_sha256": "55e430e94d975e2c47787aec313a55a67a17aa955489ed24ef48b9031b065724",
+      "dev_sha256": {
+        "candidates": "4daf79030f88bc285d35272cc8e7160e0143d99216b05740a3569f946bb186bd",
+        "queries": "ac8d6af9d1b854452627b2f6d72aed58a91bee0642344ac37932f8701fb841d9",
+        "annotations": "74837c386c4bbd2805f9976fcfd796931b2f6cfa72693b91d2f441bee473c635"
+      },
+      "anchor_queries": {
+        "0/317/en": "the plain shirt",
+        "0/317/zh": "纯色的衬衫",
+        "0/322/en": "the checkered shirt",
+        "0/322/zh": "格纹的衬衫",
+        "0/323/en": "the polka-dot shirt",
+        "0/323/zh": "波点的衬衫",
+        "0/325/en": "the floral shirt",
+        "0/325/zh": "花卉图案的衬衫",
+        "0/328/en": "the striped shirt",
+        "0/328/zh": "条纹的衬衫",
+        "1/317/en": "the plain top",
+        "1/317/zh": "纯色的上衣",
+        "1/322/en": "the checkered top",
+        "1/322/zh": "格纹的上衣",
+        "1/323/en": "the polka-dot top",
+        "1/323/zh": "波点的上衣",
+        "1/325/en": "the floral top",
+        "1/325/zh": "花卉图案的上衣",
+        "1/328/en": "the striped top",
+        "1/328/zh": "条纹的上衣",
+        "8/317/en": "the plain skirt",
+        "8/317/zh": "纯色的半身裙",
+        "8/322/en": "the checkered skirt",
+        "8/322/zh": "格纹的半身裙",
+        "8/323/en": "the polka-dot skirt",
+        "8/323/zh": "波点的半身裙",
+        "8/325/en": "the floral skirt",
+        "8/325/zh": "花卉图案的半身裙",
+        "8/328/en": "the striped skirt",
+        "8/328/zh": "条纹的半身裙",
+        "10/317/en": "the plain dress",
+        "10/317/zh": "纯色的连衣裙",
+        "10/322/en": "the checkered dress",
+        "10/322/zh": "格纹的连衣裙",
+        "10/323/en": "the polka-dot dress",
+        "10/323/zh": "波点的连衣裙",
+        "10/325/en": "the floral dress",
+        "10/325/zh": "花卉图案的连衣裙",
+        "10/328/en": "the striped dress",
+        "10/328/zh": "条纹的连衣裙"
+      }
+    },
+    "sleeve-features.json": {
+      "encoder": {
+        "model_id": "google/siglip2-base-patch16-224",
+        "revision": "75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2",
+        "files": {
+          "config.json": "fe8b5fe6d5734360678fd71c11c21e1ea3364bd8598d34295d9206335973ffd7",
+          "model.safetensors": "612923381c76ec5a9bed335d1c48827e3f2e506ac31b044b63b2031fadee6a0b",
+          "preprocessor_config.json": "9b36b57ebaf20f09bf4c22100ccc21877ea6bfe5aead0c00c59f8af8ccefacfc",
+          "special_tokens_map.json": "baec30ea10906f16adb8c18af7a34023002c1746542612b8b41c9f09e1351351",
+          "tokenizer.json": "cb9140fae3ac5122c972d37adf83e1248471a38147ad76f8215c8872c6fd8322",
+          "tokenizer.model": "61a7b147390c64585d6c3543dd6fc636906c9af3865a5548f27f31aee1d4c8e2",
+          "tokenizer_config.json": "14afe629fe4959b9e0d51e1852b8d9f7ad074f90a1a7125a4fcdd17f06e78fc8"
+        },
+        "processor_class": "SiglipProcessor",
+        "versions": {
+          "transformers": "4.51.3",
+          "tokenizers": "0.21.4",
+          "torch": "2.1.2+cu121",
+          "torchvision": "0.16.2+cu121",
+          "Pillow": "10.2.0",
+          "sentencepiece": "0.2.0",
+          "numpy": "1.26.4"
+        },
+        "dtype": "float32",
+        "attention": "eager",
+        "device": "cuda:0",
+        "max_length": 64,
+        "dimension": 768,
+        "logit_scale": 4.724453449249268,
+        "logit_bias": -16.771724700927734,
+        "padding": "max_length",
+        "truncation": false
+      },
+      "views": [
+        "full",
+        "masked",
+        "core"
+      ],
+      "candidates": 596,
+      "plan_sha256": "eea1c236f319cb3b4b7b5cb4cf3aed12243818ca76d52e007620c18ef95cb4cc",
+      "features_sha256": "4a04a4222970c1fc80c91e1f3b5ed80e9392a7babcbc84223bf71020bb2fcae9",
+      "dev_sha256": {
+        "candidates": "4daf79030f88bc285d35272cc8e7160e0143d99216b05740a3569f946bb186bd",
+        "queries": "ac8d6af9d1b854452627b2f6d72aed58a91bee0642344ac37932f8701fb841d9",
+        "annotations": "74837c386c4bbd2805f9976fcfd796931b2f6cfa72693b91d2f441bee473c635"
+      },
+      "anchor_queries": {
+        "0/157/en": "the short-sleeved shirt",
+        "0/157/zh": "短袖的衬衫",
+        "0/160/en": "the long-sleeved shirt",
+        "0/160/zh": "长袖的衬衫",
+        "1/157/en": "the short-sleeved top",
+        "1/157/zh": "短袖的上衣",
+        "1/160/en": "the long-sleeved top",
+        "1/160/zh": "长袖的上衣"
+      }
+    }
+  },
+  "paired_improvements": {
+    "pattern": {
+      "holdout": 320,
+      "groups": 318,
+      "full": 280,
+      "fused": 284,
+      "fused_improved": 12,
+      "fused_regressed": 8,
+      "paired_improvement_95pct_interval_percentage_points": [
+        -1.557632398753894,
+        4.049844236760125
+      ]
+    },
+    "sleeve": {
+      "holdout": 76,
+      "groups": 76,
+      "full": 71,
+      "fused": 73,
+      "fused_improved": 2,
+      "fused_regressed": 0,
+      "paired_improvement_95pct_interval_percentage_points": [
+        0.0,
+        6.578947368421052
+      ]
+    }
+  },
+  "mhp_draft_counts": {
+    "mhp_gt": {
+      "queries": 16,
+      "covered": 16,
+      "methods": {
+        "transformer": {
+          "strict": 12,
+          "four_correct": 1
+        },
+        "full": {
+          "strict": 14,
+          "four_correct": 3
+        },
+        "fused": {
+          "strict": 15,
+          "four_correct": 3
+        }
+      }
+    },
+    "mhp_combo": {
+      "queries": 16,
+      "covered": 14,
+      "methods": {
+        "transformer": {
+          "strict": 11,
+          "four_correct": 1
+        },
+        "full": {
+          "strict": 12,
+          "four_correct": 2
+        },
+        "fused": {
+          "strict": 13,
+          "four_correct": 2
+        }
+      }
+    }
+  },
+  "review_queue_hashes": {
+    "pattern-review-queue.json": "44fe9407512f98d4ef2c83cd7e91440efa2f6f5bba9100eaad09dd7696ba2a65",
+    "mhp-detail-review-queue.json": "bbc81cc4340c2a4018c57e89fd92f2a7c53ff3fd4a35176272097a984f2473d4",
+    "mhp-pattern-replay/queries_draft.json": "c5b25c1dff1518427f5e84092ed9968dcde427d8df85515525fb6c8c44122695"
+  }
+}

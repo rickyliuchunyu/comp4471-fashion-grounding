@@ -53,3 +53,5 @@ Grounding 2026-11-20：[比较同图配对与总体准确率选检查点](ground
 Grounding 2026-11-20：[学习方向与掩码颜色、组合排序对照与可直接运行入口](grounding/learned_hybrid_attributes_20261120.md)。
 
 Grounding 2026-11-20：[候选 Transformer 原生入口、冻结配置与开发集验收](grounding/transformer_native_20261120.md)。
+
+Grounding 2026-11-29：[图案与袖长细节特征试验和复核清单](grounding/detail_features_20261129.md)。
