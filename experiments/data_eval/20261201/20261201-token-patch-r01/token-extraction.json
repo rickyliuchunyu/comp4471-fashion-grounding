@@ -1,0 +1,81 @@
+{
+  "signature": {
+    "model_id": "google/siglip2-base-patch16-224",
+    "revision": "75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2",
+    "files": {
+      "config.json": "fe8b5fe6d5734360678fd71c11c21e1ea3364bd8598d34295d9206335973ffd7",
+      "model.safetensors": "612923381c76ec5a9bed335d1c48827e3f2e506ac31b044b63b2031fadee6a0b",
+      "preprocessor_config.json": "9b36b57ebaf20f09bf4c22100ccc21877ea6bfe5aead0c00c59f8af8ccefacfc",
+      "special_tokens_map.json": "baec30ea10906f16adb8c18af7a34023002c1746542612b8b41c9f09e1351351",
+      "tokenizer.json": "cb9140fae3ac5122c972d37adf83e1248471a38147ad76f8215c8872c6fd8322",
+      "tokenizer.model": "61a7b147390c64585d6c3543dd6fc636906c9af3865a5548f27f31aee1d4c8e2",
+      "tokenizer_config.json": "14afe629fe4959b9e0d51e1852b8d9f7ad074f90a1a7125a4fcdd17f06e78fc8"
+    },
+    "processor_class": "SiglipProcessor",
+    "versions": {
+      "transformers": "4.51.3",
+      "tokenizers": "0.21.4",
+      "torch": "2.1.2+cu121",
+      "torchvision": "0.16.2+cu121",
+      "Pillow": "10.2.0",
+      "sentencepiece": "0.2.0",
+      "numpy": "1.26.4"
+    },
+    "dtype": "float32",
+    "attention": "eager",
+    "device": "cpu",
+    "max_length": 64,
+    "dimension": 768,
+    "logit_scale": 4.724453449249268,
+    "logit_bias": -16.771724700927734,
+    "padding": "max_length",
+    "truncation": false
+  },
+  "vision": "pre-pooling final-layer 14x14 SigLIP2 contextualized spatial tokens grouped into non-overlapping 4x4 bins",
+  "text": "final contextualized subword hidden states. mask excludes special tokens; attention_mask records actual token occupancy.",
+  "summary": {
+    "fit": [
+      1317,
+      88.01099061965942
+    ],
+    "tune": [
+      182,
+      11.453166961669922
+    ],
+    "challenge": [
+      343,
+      20.113112926483154
+    ],
+    "hard": [
+      46,
+      3.2300174236297607
+    ],
+    "sleeve": [
+      412,
+      27.387558460235596
+    ],
+    "mhp": [
+      26,
+      2.1883082389831543
+    ],
+    "fp": [
+      1310,
+      75.13851690292358
+    ],
+    "sleeve-extra": [
+      20,
+      1.925837755203247
+    ]
+  },
+  "cache_hashes": {
+    "t-main.npz": "17b95ff2bed6355bf1f1bdee11033891444851948fd6f0279ce3d705343b7cda",
+    "v-challenge.npz": "1b1888e5f76008d9c7ccac94a4c881b81c7e11c9508dc2607475d61a4aab2d63",
+    "v-fit.npz": "c3e7d487be8220a07cd92b26d3df7cfec4fcfe55f327ee9f9c9605159826b99e",
+    "v-fp.npz": "a627fec905a694ade2ac3adf2e2e856a1c967482d459bd9649804261b791b067",
+    "v-hard.npz": "cd6e9bf098fb0273117bec7bc155e38f4c0e70345f602952548237f1fd9f1dc7",
+    "v-mhp.npz": "2df91e5c43700ce5c747172f9d602fcb8dabea40a0e0857b20f630c22b3e1724",
+    "v-sleeve-extra.npz": "be5d190913cbae79a53a9e23b85238924bd8a7879e2b361dbca2671c8f820a40",
+    "v-sleeve.npz": "429e22721c6114c5847ed79699cb2418239efc7a7aafe5edcc26221487f2a2a9",
+    "v-tune.npz": "f9d08eeec193ceacea8b87a778516b881ee1208019ef9f233424b0496f8deedd"
+  }
+}

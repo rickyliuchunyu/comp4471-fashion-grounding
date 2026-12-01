@@ -1,0 +1,143 @@
+{
+  "record_schema_version": 1,
+  "run_id": "wkq-pattern-pooled-dev-s0-s42-20261201-r01",
+  "experiment_id": "token-patch-pooled",
+  "owner": "data_eval",
+  "executed_by": "wkq",
+  "status": "completed",
+  "status_history": [],
+  "git_commit": null,
+  "source_checkout_base": "8945d0b00c66a4ef3c474ca621b80bfb17b2ff7b",
+  "source_files": [
+    {
+      "path": "/root/autodl-tmp/fashion-grounding/workspaces/data_eval/outputs/20261201-token-patch-r01/train_local.py",
+      "sha256": "cf6c9785477faad46583390bc3e6674914b36fb318889de7da6cf1ff36791665"
+    },
+    {
+      "path": "/root/autodl-tmp/fashion-grounding/workspaces/data_eval/outputs/20261201-token-patch-r01/evaluate_panels.py",
+      "sha256": "4a9f453a63c5fd991aa9b1b7424f027a6c8bda410344cadc295c3123f4801bab"
+    },
+    {
+      "path": "/root/autodl-tmp/fashion-grounding/workspaces/data_eval/outputs/20261201-token-patch-r01/local_api.py",
+      "sha256": "3bc22b11e6e1375a9c61e892ebc5fd2ab0dad001aa0d17357d8fb2d3bf0f568a"
+    },
+    {
+      "path": "/root/autodl-tmp/fashion-grounding/workspaces/data_eval/outputs/20261201-token-patch-r01/run_panel_evaluations.py",
+      "sha256": "c6bb339d326adf507eb38946f28f4bd04fb18481f8de79ebc1db3421c593e2d6"
+    }
+  ],
+  "split": "dev",
+  "candidate_source": "predicted",
+  "seed": 42,
+  "weights_origin": "Frozen SigLIP 2 + transformer-full s42 + pattern-set adapter s42",
+  "artifacts": {
+    "resolved_config": {
+      "path": "/root/autodl-tmp/fashion-grounding/workspaces/data_eval/outputs/20261201-token-patch-r01/seed-42/selection.json",
+      "sha256": "516366ec767bc635d6696be5a6c1579322c909c179ffe2dd9fe20eb9ff97ddff"
+    },
+    "image_manifest": {
+      "path": "/root/autodl-tmp/fashion-grounding/shared/processed/fp_dev250_v1/image_manifest.json",
+      "sha256": "c8c3b24d5a21f93a32060d2fdd9772102bf48b0d6504d60a3466444c7866ecdc"
+    },
+    "query_manifest": {
+      "path": "/root/autodl-tmp/fashion-grounding/workspaces/data_eval/outputs/20261201-pattern-set-r01/s0-panel.json",
+      "sha256": "c1de68302acf347937343950d5ffab47854fe12f56325d3641db0c47e12062fc"
+    },
+    "candidate_manifest": {
+      "path": "/root/autodl-tmp/fashion-grounding/shared/candidates/combo-u28318-dev250-20261119-r01/selected_candidates/candidates_predicted.json",
+      "sha256": "4daf79030f88bc285d35272cc8e7160e0143d99216b05740a3569f946bb186bd"
+    },
+    "annotations": {
+      "path": "/root/autodl-tmp/fashion-grounding/shared/processed/fp_dev250_v1/annotations_coco.json",
+      "sha256": "74837c386c4bbd2805f9976fcfd796931b2f6cfa72693b91d2f441bee473c635"
+    },
+    "predictions": {
+      "path": "/root/autodl-tmp/fashion-grounding/workspaces/data_eval/outputs/20261201-token-patch-r01/choices-s0.json",
+      "sha256": "a37cc7b823e4c75044253dafe84237a8aef39752f56d0a27fc302994d6a7abb6"
+    },
+    "metrics": {
+      "path": "/root/autodl-tmp/fashion-grounding/workspaces/data_eval/outputs/20261201-token-patch-r01/eval-s0.json",
+      "sha256": "9973e9aa205d193cc51f761339f7136b952d1eef4b1cadf23070e7e4389eb5fc"
+    },
+    "logs": {
+      "path": "/root/autodl-tmp/fashion-grounding/workspaces/data_eval/outputs/20261201-token-patch-r01/eval-panels.log",
+      "sha256": "33a4e67afb770d9cde91ce4a80cba9c7423d3ce3b419f5fda7639ecac1a9361b"
+    },
+    "fit_plan": {
+      "path": "/root/autodl-tmp/fashion-grounding/workspaces/data_eval/outputs/20261201-pattern-set-r01/plan.json",
+      "sha256": "abcdbf33a248e344cf76be5448f72ec602711e7b6c9d402cd247e4af12a15df5"
+    },
+    "fit_log": {
+      "path": "/root/autodl-tmp/fashion-grounding/workspaces/data_eval/outputs/20261201-token-patch-r01/train-42.log",
+      "sha256": "7acbfb5a1983f78cc704682f70e7de1e4dad2bbbcb82d02b0b2811a3e822fec3"
+    },
+    "frozen_pattern_adapter": {
+      "path": "/root/autodl-tmp/fashion-grounding/workspaces/data_eval/outputs/20261201-pattern-set-r01/adapter.npz",
+      "sha256": "62a870d662f388e55ea13eeca31baf977d2b64366336a3c0019ceadca1d0571d"
+    }
+  },
+  "parent_run_ids": [
+    "wkq-pattern-set-dev-s0-s42-20261201-r01"
+  ],
+  "checkpoint": {
+    "path": "/root/autodl-tmp/fashion-grounding/workspaces/data_eval/outputs/20261201-token-patch-r01/seed-42/pooled.pt",
+    "sha256": "803499f5863b96105b7b5700c1d4e449141509710b7af8e9f07a2420b166537e"
+  },
+  "fit_and_selection": {
+    "fit_images": 1303,
+    "fit_instances": 1317,
+    "tune_images": 74,
+    "tune_queries": 400,
+    "residual_scale": 4.0,
+    "decision_threshold": -15.318920135498047,
+    "tune_set_micro_f1": 0.7466960352422908
+  },
+  "environment": {
+    "device": "cpu",
+    "record": {
+      "path": "/root/autodl-tmp/fashion-grounding/workspaces/data_eval/outputs/20261201-token-patch-r01/handoff.md",
+      "sha256": "029104f54f552536ce683b7478d2c61cad14853bffc21f00139e8b3171af881d"
+    }
+  },
+  "command": [
+    "<runner sys.executable>",
+    "/root/autodl-tmp/fashion-grounding/workspaces/data_eval/outputs/20261201-token-patch-r01/evaluate_panels.py",
+    "--subset",
+    "s0",
+    "--seed",
+    "42"
+  ],
+  "evaluation": {
+    "images": 111,
+    "queries": 500,
+    "gt_target_occurrences": 506,
+    "covered_gt_target_occurrences": 464,
+    "judged_candidate_occurrences": 1054,
+    "all_predicted_candidate_occurrences": 3134,
+    "prediction_records": 500,
+    "missing_records": 0,
+    "failed_records": 0,
+    "scale": "fraction [0,1]",
+    "set_metrics": {
+      "micro_precision": 0.6931464174454829,
+      "micro_recall": 0.8794466403162056,
+      "micro_f1": 0.7752613240418118,
+      "exact_set_accuracy": 0.618
+    },
+    "set_counts": {
+      "true_positives": 445,
+      "predicted_instances": 642,
+      "target_instances": 506,
+      "exact_queries": 309
+    },
+    "population": "Bilingual dev queries derived from Fashionpedia annotations. S0 predictions matched to known attribute labels are judged. Uncovered annotated targets count as misses. Independent human query review pending.",
+    "registry_metric_scope": "Official single-target, geometric, segmentation AP and latency fields are inapplicable to this attribute-set evaluation or were not measured.",
+    "results_key": "metrics.overall.old_vs_pooled.optimized"
+  },
+  "failure": null,
+  "provenance_note": "Indexed retrospectively from saved artifacts. No historical source commit for the December experiment scripts or time-stamped status transitions was recorded; exact scripts are identified by SHA-256. The results and resolved selection files contain multiple named conditions.",
+  "command_evidence": {
+    "path": "/root/autodl-tmp/fashion-grounding/workspaces/data_eval/outputs/20261201-token-patch-r01/run_panel_evaluations.py",
+    "sha256": "c6bb339d326adf507eb38946f28f4bd04fb18481f8de79ebc1db3421c593e2d6"
+  }
+}

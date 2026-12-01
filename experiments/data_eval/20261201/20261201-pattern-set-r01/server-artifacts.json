@@ -1,0 +1,37 @@
+{
+  "root": "/root/autodl-tmp/fashion-grounding/workspaces/data_eval/outputs/20261201-pattern-set-r01",
+  "files": {
+    "adapter.npz": {
+      "bytes": 41466,
+      "sha256": "62a870d662f388e55ea13eeca31baf977d2b64366336a3c0019ceadca1d0571d"
+    },
+    "challenge-predictions.json": {
+      "bytes": 267047,
+      "sha256": "b6789a0c63256a050ddb75295c28139bd82f4911aba9fbeffe503f8cd33ef72e"
+    },
+    "pattern-set-release.zip": {
+      "bytes": 852655,
+      "sha256": "2dd19f49ad7f0da198fca0cc17819d6db1c46b59a6bd6f358435ad9a192ca37d"
+    },
+    "plan.json": {
+      "bytes": 1220538,
+      "sha256": "abcdbf33a248e344cf76be5448f72ec602711e7b6c9d402cd247e4af12a15df5"
+    },
+    "regression/fp_combo-adapter-evaluation.json": {
+      "bytes": 622732,
+      "sha256": "3ab9f1d0604e97b3834a70a9f71018551a094176e76d2b7322752b89ddbbf7a6"
+    },
+    "regression/mhp_combo-adapter-evaluation.json": {
+      "bytes": 18160,
+      "sha256": "7d08e91e10ae699c21e6b4c211258817e78e28927a1ecc31927a7ab5a1645f8d"
+    },
+    "s0-results.json": {
+      "bytes": 368675,
+      "sha256": "d89fe36c5ee4d65282e78930e8f960d4879bd043fbfd3d72ca82e37cf15d9019"
+    },
+    "tune-predictions.json": {
+      "bytes": 134429,
+      "sha256": "cb015a37fc2a54f0ee41154f630970e71149341e03d098c8784b8cc5e43610dd"
+    }
+  }
+}
