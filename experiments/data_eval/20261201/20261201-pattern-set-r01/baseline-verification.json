@@ -1,0 +1,18 @@
+{
+  "queries": 64,
+  "images": 20,
+  "same_top1_as_native": 64,
+  "max_abs_score_error_vs_handoff": 4.291534423828125e-06,
+  "reference": "/root/autodl-tmp/fashion-grounding/runs/grounding/transformer-native-dev-20261120-r01/fp_combo/transformer-full/predictions.jsonl",
+  "model": {
+    "seed": 42,
+    "checkpoint_sha256": "9344be674728684cb84fce555b7f3ff0ad466c606b5b3ab19771e5fa7850e129",
+    "encoder_signature_sha256": "bdfc779d1c1b5687815ce2e0d06e905ea72ba1c0765e42c8cf2a026c5c891134",
+    "category_map_sha256": "312962272f84a13b2a8e046534e08fe63e03a7698c9bbba0add7227795a4b14d",
+    "calibration_weights": [
+      5,
+      0,
+      10
+    ]
+  }
+}

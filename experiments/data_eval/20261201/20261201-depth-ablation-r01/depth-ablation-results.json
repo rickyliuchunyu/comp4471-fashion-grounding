@@ -1,0 +1,866 @@
+{
+  "protocol": "Compare 1 vs 3 encoder blocks. Block 1 and all non-stack parameters share initialization per seed; new blocks independently initialized. Frozen pooled SigLIP 2 inputs, width 64, FFN 128, four heads, same masks and geometry. Same 5220 fit queries and 384 internal validation queries, same sampling, 490 updates, batch 32, seed 42/43/44, AdamW, data loss, same checkpoint selection and external calibration. Fixed external FP and MHP development sets. External outcomes descriptive; no retuning or deployment.\nAdditional joint capacity check before reading external scores: three layers, width 128, 8 heads at 16 dimensions each, FFN 256. All other selection/training settings fixed. This changes multiple architectural dimensions together and is not a depth-only contrast. No outcomes used to choose it.\n",
+  "formal_selection": {
+    "fp": {
+      "depth-1/42/raw": {
+        "strict": 539,
+        "mask_success": 577,
+        "count": 642
+      },
+      "depth-1/42/full": {
+        "strict": 592,
+        "mask_success": 606,
+        "count": 642
+      },
+      "depth-1/43/raw": {
+        "strict": 538,
+        "mask_success": 578,
+        "count": 642
+      },
+      "depth-1/43/full": {
+        "strict": 586,
+        "mask_success": 601,
+        "count": 642
+      },
+      "depth-1/44/raw": {
+        "strict": 532,
+        "mask_success": 576,
+        "count": 642
+      },
+      "depth-1/44/full": {
+        "strict": 588,
+        "mask_success": 601,
+        "count": 642
+      },
+      "depth-3/42/raw": {
+        "strict": 530,
+        "mask_success": 571,
+        "count": 642
+      },
+      "depth-3/42/full": {
+        "strict": 586,
+        "mask_success": 599,
+        "count": 642
+      },
+      "depth-3/43/raw": {
+        "strict": 529,
+        "mask_success": 571,
+        "count": 642
+      },
+      "depth-3/43/full": {
+        "strict": 589,
+        "mask_success": 604,
+        "count": 642
+      },
+      "depth-3/44/raw": {
+        "strict": 533,
+        "mask_success": 575,
+        "count": 642
+      },
+      "depth-3/44/full": {
+        "strict": 587,
+        "mask_success": 602,
+        "count": 642
+      },
+      "wide-3/42/raw": {
+        "strict": 535,
+        "mask_success": 580,
+        "count": 642
+      },
+      "wide-3/42/full": {
+        "strict": 592,
+        "mask_success": 604,
+        "count": 642
+      },
+      "wide-3/43/raw": {
+        "strict": 532,
+        "mask_success": 577,
+        "count": 642
+      },
+      "wide-3/43/full": {
+        "strict": 589,
+        "mask_success": 602,
+        "count": 642
+      },
+      "wide-3/44/raw": {
+        "strict": 540,
+        "mask_success": 586,
+        "count": 642
+      },
+      "wide-3/44/full": {
+        "strict": 589,
+        "mask_success": 602,
+        "count": 642
+      }
+    },
+    "mhp": {
+      "depth-1/42/raw": {
+        "strict": 681,
+        "mask_success": 760,
+        "count": 1036,
+        "left": 191,
+        "color": 60
+      },
+      "depth-1/42/full": {
+        "strict": 797,
+        "mask_success": 831,
+        "count": 1036,
+        "left": 250,
+        "color": 70
+      },
+      "depth-1/43/raw": {
+        "strict": 671,
+        "mask_success": 745,
+        "count": 1036,
+        "left": 187,
+        "color": 54
+      },
+      "depth-1/43/full": {
+        "strict": 780,
+        "mask_success": 813,
+        "count": 1036,
+        "left": 243,
+        "color": 63
+      },
+      "depth-1/44/raw": {
+        "strict": 681,
+        "mask_success": 758,
+        "count": 1036,
+        "left": 195,
+        "color": 55
+      },
+      "depth-1/44/full": {
+        "strict": 789,
+        "mask_success": 822,
+        "count": 1036,
+        "left": 248,
+        "color": 64
+      },
+      "depth-3/42/raw": {
+        "strict": 670,
+        "mask_success": 745,
+        "count": 1036,
+        "left": 193,
+        "color": 51
+      },
+      "depth-3/42/full": {
+        "strict": 774,
+        "mask_success": 804,
+        "count": 1036,
+        "left": 244,
+        "color": 58
+      },
+      "depth-3/43/raw": {
+        "strict": 685,
+        "mask_success": 760,
+        "count": 1036,
+        "left": 200,
+        "color": 59
+      },
+      "depth-3/43/full": {
+        "strict": 787,
+        "mask_success": 816,
+        "count": 1036,
+        "left": 248,
+        "color": 64
+      },
+      "depth-3/44/raw": {
+        "strict": 665,
+        "mask_success": 746,
+        "count": 1036,
+        "left": 184,
+        "color": 50
+      },
+      "depth-3/44/full": {
+        "strict": 783,
+        "mask_success": 817,
+        "count": 1036,
+        "left": 246,
+        "color": 64
+      },
+      "wide-3/42/raw": {
+        "strict": 677,
+        "mask_success": 754,
+        "count": 1036,
+        "left": 190,
+        "color": 57
+      },
+      "wide-3/42/full": {
+        "strict": 787,
+        "mask_success": 820,
+        "count": 1036,
+        "left": 247,
+        "color": 64
+      },
+      "wide-3/43/raw": {
+        "strict": 666,
+        "mask_success": 744,
+        "count": 1036,
+        "left": 187,
+        "color": 56
+      },
+      "wide-3/43/full": {
+        "strict": 784,
+        "mask_success": 816,
+        "count": 1036,
+        "left": 245,
+        "color": 61
+      },
+      "wide-3/44/raw": {
+        "strict": 672,
+        "mask_success": 751,
+        "count": 1036,
+        "left": 187,
+        "color": 61
+      },
+      "wide-3/44/full": {
+        "strict": 789,
+        "mask_success": 822,
+        "count": 1036,
+        "left": 244,
+        "color": 68
+      }
+    }
+  },
+  "fit": {
+    "depth-1": {
+      "42": {
+        "queries": 5184,
+        "strict": 4763,
+        "mean_CE": 0.2555817163744826
+      },
+      "43": {
+        "queries": 5184,
+        "strict": 4717,
+        "mean_CE": 0.27923275459051866
+      },
+      "44": {
+        "queries": 5184,
+        "strict": 4773,
+        "mean_CE": 0.24785244556856745
+      }
+    },
+    "depth-3": {
+      "42": {
+        "queries": 5184,
+        "strict": 4538,
+        "mean_CE": 0.3630878596256177
+      },
+      "43": {
+        "queries": 5184,
+        "strict": 4731,
+        "mean_CE": 0.2691392490502309
+      },
+      "44": {
+        "queries": 5184,
+        "strict": 4770,
+        "mean_CE": 0.2556782330466825
+      }
+    },
+    "wide-3": {
+      "42": {
+        "queries": 5184,
+        "strict": 4791,
+        "mean_CE": 0.238493059232923
+      },
+      "43": {
+        "queries": 5184,
+        "strict": 4727,
+        "mean_CE": 0.2793202597164997
+      },
+      "44": {
+        "queries": 5184,
+        "strict": 4785,
+        "mean_CE": 0.23051638123981746
+      }
+    }
+  },
+  "strict_paired_intervals": {
+    "fp_combo": {
+      "depth-3/raw": {
+        "delta_pp": -0.8826583592938735,
+        "ci95_pp": [
+          -1.8743667679837897,
+          -3.43617184792764e-17
+        ]
+      },
+      "wide-3/raw": {
+        "delta_pp": -0.1038421599169262,
+        "ci95_pp": [
+          -1.156677181913775,
+          0.9206059928443638
+        ]
+      },
+      "depth-3/full": {
+        "delta_pp": -0.20768431983385255,
+        "ci95_pp": [
+          -0.6070849856076007,
+          0.15723270440251574
+        ]
+      },
+      "wide-3/full": {
+        "delta_pp": 0.20768431983385258,
+        "ci95_pp": [
+          -0.3048780487804878,
+          0.7057546145494029
+        ]
+      }
+    },
+    "mhp_combo": {
+      "depth-3/raw": {
+        "delta_pp": -0.41827541827541825,
+        "ci95_pp": [
+          -1.2970168612191961,
+          0.46857542953769904
+        ]
+      },
+      "wide-3/raw": {
+        "delta_pp": -0.5791505791505791,
+        "ci95_pp": [
+          -1.590366526574606,
+          0.4470417035072201
+        ]
+      },
+      "depth-3/full": {
+        "delta_pp": -0.7078507078507078,
+        "ci95_pp": [
+          -1.217948717948718,
+          -0.22262514633462038
+        ]
+      },
+      "wide-3/full": {
+        "delta_pp": -0.19305019305019305,
+        "ci95_pp": [
+          -0.6862745098039216,
+          0.26560424966799473
+        ]
+      }
+    }
+  },
+  "pattern": {
+    "depth-1": {
+      "42": [
+        55.68268497330282,
+        74.60184409052808
+      ],
+      "43": [
+        58.55513307984791,
+        75.02088554720133
+      ],
+      "44": [
+        57.979502196193266,
+        75.61181434599156
+      ]
+    },
+    "depth-3": {
+      "42": [
+        58.465991316931984,
+        75.08361204013379
+      ],
+      "43": [
+        59.55299206921413,
+        77.33105218135158
+      ],
+      "44": [
+        59.63687150837988,
+        74.79541734860884
+      ]
+    },
+    "wide-3": {
+      "42": [
+        60.33519553072626,
+        75.70247933884298
+      ],
+      "43": [
+        59.28016937191249,
+        76.62447257383967
+      ],
+      "44": [
+        59.14285714285714,
+        73.85358004827032
+      ]
+    }
+  },
+  "seeds": {
+    "depth-1": [
+      {
+        "selected": {
+          "step": 490,
+          "score": 0.734375,
+          "direction": 90,
+          "color": 49
+        },
+        "history": [
+          {
+            "step": 98,
+            "score": 0.61328125,
+            "direction": 73,
+            "color": 42
+          },
+          {
+            "step": 196,
+            "score": 0.62890625,
+            "direction": 79,
+            "color": 41
+          },
+          {
+            "step": 294,
+            "score": 0.7109375,
+            "direction": 86,
+            "color": 48
+          },
+          {
+            "step": 392,
+            "score": 0.71484375,
+            "direction": 89,
+            "color": 47
+          },
+          {
+            "step": 490,
+            "score": 0.734375,
+            "direction": 90,
+            "color": 49
+          }
+        ],
+        "seconds": 11.012574695050716,
+        "checkpoint_hash": "9344be674728684cb84fce555b7f3ff0ad466c606b5b3ab19771e5fa7850e129",
+        "order_hash": "6274b7824e53aed9173c08a6a8c33ab405dfde87e4d144426c583a712c4401bd",
+        "fit_file_sha": "53f6b103093141d598b075e26a648aa737061dca433e71026031b5e2b9810057",
+        "tuning_file_sha": "785eb608d169573269cab8237930fd7c54303656f9867fff2a885214e7fc6d0f",
+        "parameters": 728260,
+        "max_abs_weight_difference_vs_archived": 0.0,
+        "same_checkpoint_update_as_archive": true,
+        "depth": 1,
+        "seed": 42,
+        "width": 64,
+        "heads": 4,
+        "ffn": 128,
+        "updates": 490
+      },
+      {
+        "selected": {
+          "step": 490,
+          "score": 0.74609375,
+          "direction": 87,
+          "color": 52
+        },
+        "history": [
+          {
+            "step": 98,
+            "score": 0.62109375,
+            "direction": 75,
+            "color": 42
+          },
+          {
+            "step": 196,
+            "score": 0.6484375,
+            "direction": 80,
+            "color": 43
+          },
+          {
+            "step": 294,
+            "score": 0.69921875,
+            "direction": 83,
+            "color": 48
+          },
+          {
+            "step": 392,
+            "score": 0.7109375,
+            "direction": 90,
+            "color": 46
+          },
+          {
+            "step": 490,
+            "score": 0.74609375,
+            "direction": 87,
+            "color": 52
+          }
+        ],
+        "seconds": 10.430498130619526,
+        "checkpoint_hash": "b2f4c1e48105dc70c561671d810c32bc20e0ec3fba1a65756039d281a50709c5",
+        "order_hash": "6274b7824e53aed9173c08a6a8c33ab405dfde87e4d144426c583a712c4401bd",
+        "fit_file_sha": "53f6b103093141d598b075e26a648aa737061dca433e71026031b5e2b9810057",
+        "tuning_file_sha": "785eb608d169573269cab8237930fd7c54303656f9867fff2a885214e7fc6d0f",
+        "parameters": 728260,
+        "max_abs_weight_difference_vs_archived": 0.0,
+        "same_checkpoint_update_as_archive": true,
+        "depth": 1,
+        "seed": 43,
+        "width": 64,
+        "heads": 4,
+        "ffn": 128,
+        "updates": 490
+      },
+      {
+        "selected": {
+          "step": 490,
+          "score": 0.75390625,
+          "direction": 95,
+          "color": 49
+        },
+        "history": [
+          {
+            "step": 98,
+            "score": 0.6484375,
+            "direction": 76,
+            "color": 45
+          },
+          {
+            "step": 196,
+            "score": 0.6484375,
+            "direction": 80,
+            "color": 43
+          },
+          {
+            "step": 294,
+            "score": 0.70703125,
+            "direction": 91,
+            "color": 45
+          },
+          {
+            "step": 392,
+            "score": 0.71875,
+            "direction": 88,
+            "color": 48
+          },
+          {
+            "step": 490,
+            "score": 0.75390625,
+            "direction": 95,
+            "color": 49
+          }
+        ],
+        "seconds": 10.374818675220013,
+        "checkpoint_hash": "115a77497e097be876348a1933906742e931d0ca31681f793a8fc109345b1862",
+        "order_hash": "6274b7824e53aed9173c08a6a8c33ab405dfde87e4d144426c583a712c4401bd",
+        "fit_file_sha": "53f6b103093141d598b075e26a648aa737061dca433e71026031b5e2b9810057",
+        "tuning_file_sha": "785eb608d169573269cab8237930fd7c54303656f9867fff2a885214e7fc6d0f",
+        "parameters": 728260,
+        "max_abs_weight_difference_vs_archived": 0.0,
+        "same_checkpoint_update_as_archive": true,
+        "depth": 1,
+        "seed": 44,
+        "width": 64,
+        "heads": 4,
+        "ffn": 128,
+        "updates": 490
+      }
+    ],
+    "depth-3": [
+      {
+        "selected": {
+          "step": 294,
+          "score": 0.74609375,
+          "direction": 89,
+          "color": 51
+        },
+        "history": [
+          {
+            "step": 98,
+            "score": 0.625,
+            "direction": 76,
+            "color": 42
+          },
+          {
+            "step": 196,
+            "score": 0.6796875,
+            "direction": 84,
+            "color": 45
+          },
+          {
+            "step": 294,
+            "score": 0.74609375,
+            "direction": 89,
+            "color": 51
+          },
+          {
+            "step": 392,
+            "score": 0.7109375,
+            "direction": 84,
+            "color": 49
+          },
+          {
+            "step": 490,
+            "score": 0.7421875,
+            "direction": 92,
+            "color": 49
+          }
+        ],
+        "seconds": 15.668164126574993,
+        "checkpoint_hash": "cd0c08618fb1b87d097f44878f096ca27c3d4ad69d5c5b6f7c8d87e0d797eee1",
+        "order_hash": "6274b7824e53aed9173c08a6a8c33ab405dfde87e4d144426c583a712c4401bd",
+        "fit_file_sha": "53f6b103093141d598b075e26a648aa737061dca433e71026031b5e2b9810057",
+        "tuning_file_sha": "785eb608d169573269cab8237930fd7c54303656f9867fff2a885214e7fc6d0f",
+        "parameters": 795204,
+        "depth": 3,
+        "seed": 42,
+        "width": 64,
+        "heads": 4,
+        "ffn": 128,
+        "updates": 490
+      },
+      {
+        "selected": {
+          "step": 490,
+          "score": 0.75,
+          "direction": 94,
+          "color": 49
+        },
+        "history": [
+          {
+            "step": 98,
+            "score": 0.65234375,
+            "direction": 79,
+            "color": 44
+          },
+          {
+            "step": 196,
+            "score": 0.66796875,
+            "direction": 81,
+            "color": 45
+          },
+          {
+            "step": 294,
+            "score": 0.71875,
+            "direction": 84,
+            "color": 50
+          },
+          {
+            "step": 392,
+            "score": 0.73046875,
+            "direction": 89,
+            "color": 49
+          },
+          {
+            "step": 490,
+            "score": 0.75,
+            "direction": 94,
+            "color": 49
+          }
+        ],
+        "seconds": 15.016413498669863,
+        "checkpoint_hash": "a350e1b9ac7faed004208d0a2531575d9a54976f53b245a1a8d17ba832da07ff",
+        "order_hash": "6274b7824e53aed9173c08a6a8c33ab405dfde87e4d144426c583a712c4401bd",
+        "fit_file_sha": "53f6b103093141d598b075e26a648aa737061dca433e71026031b5e2b9810057",
+        "tuning_file_sha": "785eb608d169573269cab8237930fd7c54303656f9867fff2a885214e7fc6d0f",
+        "parameters": 795204,
+        "depth": 3,
+        "seed": 43,
+        "width": 64,
+        "heads": 4,
+        "ffn": 128,
+        "updates": 490
+      },
+      {
+        "selected": {
+          "step": 490,
+          "score": 0.7265625,
+          "direction": 94,
+          "color": 46
+        },
+        "history": [
+          {
+            "step": 98,
+            "score": 0.6328125,
+            "direction": 76,
+            "color": 43
+          },
+          {
+            "step": 196,
+            "score": 0.65625,
+            "direction": 80,
+            "color": 44
+          },
+          {
+            "step": 294,
+            "score": 0.68359375,
+            "direction": 87,
+            "color": 44
+          },
+          {
+            "step": 392,
+            "score": 0.72265625,
+            "direction": 89,
+            "color": 48
+          },
+          {
+            "step": 490,
+            "score": 0.7265625,
+            "direction": 94,
+            "color": 46
+          }
+        ],
+        "seconds": 14.747069295495749,
+        "checkpoint_hash": "96ee21dd0355571fc908e0063412e5af6c418c2d11dca2f0bc923eb1f611341c",
+        "order_hash": "6274b7824e53aed9173c08a6a8c33ab405dfde87e4d144426c583a712c4401bd",
+        "fit_file_sha": "53f6b103093141d598b075e26a648aa737061dca433e71026031b5e2b9810057",
+        "tuning_file_sha": "785eb608d169573269cab8237930fd7c54303656f9867fff2a885214e7fc6d0f",
+        "parameters": 795204,
+        "depth": 3,
+        "seed": 44,
+        "width": 64,
+        "heads": 4,
+        "ffn": 128,
+        "updates": 490
+      }
+    ],
+    "wide-3": [
+      {
+        "selected": {
+          "step": 490,
+          "score": 0.76953125,
+          "direction": 95,
+          "color": 51
+        },
+        "history": [
+          {
+            "step": 98,
+            "score": 0.67578125,
+            "direction": 79,
+            "color": 47
+          },
+          {
+            "step": 196,
+            "score": 0.65234375,
+            "direction": 79,
+            "color": 44
+          },
+          {
+            "step": 294,
+            "score": 0.70703125,
+            "direction": 91,
+            "color": 45
+          },
+          {
+            "step": 392,
+            "score": 0.734375,
+            "direction": 90,
+            "color": 49
+          },
+          {
+            "step": 490,
+            "score": 0.76953125,
+            "direction": 95,
+            "color": 51
+          }
+        ],
+        "seconds": 20.948291335254908,
+        "checkpoint_hash": "dc6f9bbcf8770de401d9c70d8c0c511ca7eeba2da513efb7b322014ec1d8ba60",
+        "order_hash": "6274b7824e53aed9173c08a6a8c33ab405dfde87e4d144426c583a712c4401bd",
+        "fit_file_sha": "53f6b103093141d598b075e26a648aa737061dca433e71026031b5e2b9810057",
+        "tuning_file_sha": "785eb608d169573269cab8237930fd7c54303656f9867fff2a885214e7fc6d0f",
+        "parameters": 1204868,
+        "depth": 3,
+        "width": 128,
+        "heads": 8,
+        "ffn": 256,
+        "seed": 42,
+        "updates": 490
+      },
+      {
+        "selected": {
+          "step": 392,
+          "score": 0.71484375,
+          "direction": 91,
+          "color": 46
+        },
+        "history": [
+          {
+            "step": 98,
+            "score": 0.6640625,
+            "direction": 78,
+            "color": 46
+          },
+          {
+            "step": 196,
+            "score": 0.63671875,
+            "direction": 79,
+            "color": 42
+          },
+          {
+            "step": 294,
+            "score": 0.70703125,
+            "direction": 87,
+            "color": 47
+          },
+          {
+            "step": 392,
+            "score": 0.71484375,
+            "direction": 91,
+            "color": 46
+          },
+          {
+            "step": 490,
+            "score": 0.703125,
+            "direction": 92,
+            "color": 44
+          }
+        ],
+        "seconds": 20.57284725084901,
+        "checkpoint_hash": "22937b774ce906490ff8829e7822b4705ed31b6fe4ba545f9365da52b7042b47",
+        "order_hash": "6274b7824e53aed9173c08a6a8c33ab405dfde87e4d144426c583a712c4401bd",
+        "fit_file_sha": "53f6b103093141d598b075e26a648aa737061dca433e71026031b5e2b9810057",
+        "tuning_file_sha": "785eb608d169573269cab8237930fd7c54303656f9867fff2a885214e7fc6d0f",
+        "parameters": 1204868,
+        "depth": 3,
+        "width": 128,
+        "heads": 8,
+        "ffn": 256,
+        "seed": 43,
+        "updates": 490
+      },
+      {
+        "selected": {
+          "step": 490,
+          "score": 0.765625,
+          "direction": 94,
+          "color": 51
+        },
+        "history": [
+          {
+            "step": 98,
+            "score": 0.63671875,
+            "direction": 77,
+            "color": 43
+          },
+          {
+            "step": 196,
+            "score": 0.703125,
+            "direction": 86,
+            "color": 47
+          },
+          {
+            "step": 294,
+            "score": 0.7109375,
+            "direction": 88,
+            "color": 47
+          },
+          {
+            "step": 392,
+            "score": 0.74609375,
+            "direction": 93,
+            "color": 49
+          },
+          {
+            "step": 490,
+            "score": 0.765625,
+            "direction": 94,
+            "color": 51
+          }
+        ],
+        "seconds": 20.770955443382263,
+        "checkpoint_hash": "859ae823c73233215abcc0445eeed0c2e6fb1b68cd050e7eb6d6000fa93798ea",
+        "order_hash": "6274b7824e53aed9173c08a6a8c33ab405dfde87e4d144426c583a712c4401bd",
+        "fit_file_sha": "53f6b103093141d598b075e26a648aa737061dca433e71026031b5e2b9810057",
+        "tuning_file_sha": "785eb608d169573269cab8237930fd7c54303656f9867fff2a885214e7fc6d0f",
+        "parameters": 1204868,
+        "depth": 3,
+        "width": 128,
+        "heads": 8,
+        "ffn": 256,
+        "seed": 44,
+        "updates": 490
+      }
+    ]
+  }
+}

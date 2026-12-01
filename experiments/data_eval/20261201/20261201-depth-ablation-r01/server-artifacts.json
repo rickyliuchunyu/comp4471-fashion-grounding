@@ -1,0 +1,89 @@
+{
+  "root": "/root/autodl-tmp/fashion-grounding/workspaces/data_eval/outputs/20261201-depth-ablation-r01",
+  "files": {
+    "depth-1/seed-42/selected.pt": {
+      "bytes": 2962910,
+      "sha256": "9344be674728684cb84fce555b7f3ff0ad466c606b5b3ab19771e5fa7850e129"
+    },
+    "depth-1/seed-42/supervised/selected.pt": {
+      "bytes": 2962910,
+      "sha256": "9344be674728684cb84fce555b7f3ff0ad466c606b5b3ab19771e5fa7850e129"
+    },
+    "depth-1/seed-43/selected.pt": {
+      "bytes": 2962910,
+      "sha256": "b2f4c1e48105dc70c561671d810c32bc20e0ec3fba1a65756039d281a50709c5"
+    },
+    "depth-1/seed-43/supervised/selected.pt": {
+      "bytes": 2962910,
+      "sha256": "b2f4c1e48105dc70c561671d810c32bc20e0ec3fba1a65756039d281a50709c5"
+    },
+    "depth-1/seed-44/selected.pt": {
+      "bytes": 2962910,
+      "sha256": "115a77497e097be876348a1933906742e931d0ca31681f793a8fc109345b1862"
+    },
+    "depth-1/seed-44/supervised/selected.pt": {
+      "bytes": 2962910,
+      "sha256": "115a77497e097be876348a1933906742e931d0ca31681f793a8fc109345b1862"
+    },
+    "depth-3/seed-42/selected.pt": {
+      "bytes": 3239278,
+      "sha256": "cd0c08618fb1b87d097f44878f096ca27c3d4ad69d5c5b6f7c8d87e0d797eee1"
+    },
+    "depth-3/seed-42/supervised/selected.pt": {
+      "bytes": 3239278,
+      "sha256": "cd0c08618fb1b87d097f44878f096ca27c3d4ad69d5c5b6f7c8d87e0d797eee1"
+    },
+    "depth-3/seed-43/selected.pt": {
+      "bytes": 3239278,
+      "sha256": "a350e1b9ac7faed004208d0a2531575d9a54976f53b245a1a8d17ba832da07ff"
+    },
+    "depth-3/seed-43/supervised/selected.pt": {
+      "bytes": 3239278,
+      "sha256": "a350e1b9ac7faed004208d0a2531575d9a54976f53b245a1a8d17ba832da07ff"
+    },
+    "depth-3/seed-44/selected.pt": {
+      "bytes": 3239278,
+      "sha256": "96ee21dd0355571fc908e0063412e5af6c418c2d11dca2f0bc923eb1f611341c"
+    },
+    "depth-3/seed-44/supervised/selected.pt": {
+      "bytes": 3239278,
+      "sha256": "96ee21dd0355571fc908e0063412e5af6c418c2d11dca2f0bc923eb1f611341c"
+    },
+    "depth-ablation-results.json": {
+      "bytes": 22014,
+      "sha256": "8b04c97a1f73b39980e3174ebc4b32f59b8256e321db4fbd186d8ab867ee2f04"
+    },
+    "fp_combo-choices.json": {
+      "bytes": 447254,
+      "sha256": "3b095d916a9a57aaa7b12ab7d4ae541bc1581ebe924d21581dfca1e710735d5d"
+    },
+    "mhp_combo-choices.json": {
+      "bytes": 710796,
+      "sha256": "ac9b80d5abc09f818b991e4d65c63b374db6e7db0c52f267a0f33814f3c150ee"
+    },
+    "wide-3/seed-42/selected.pt": {
+      "bytes": 4877998,
+      "sha256": "dc6f9bbcf8770de401d9c70d8c0c511ca7eeba2da513efb7b322014ec1d8ba60"
+    },
+    "wide-3/seed-42/supervised/selected.pt": {
+      "bytes": 4877998,
+      "sha256": "dc6f9bbcf8770de401d9c70d8c0c511ca7eeba2da513efb7b322014ec1d8ba60"
+    },
+    "wide-3/seed-43/selected.pt": {
+      "bytes": 4877998,
+      "sha256": "22937b774ce906490ff8829e7822b4705ed31b6fe4ba545f9365da52b7042b47"
+    },
+    "wide-3/seed-43/supervised/selected.pt": {
+      "bytes": 4877998,
+      "sha256": "22937b774ce906490ff8829e7822b4705ed31b6fe4ba545f9365da52b7042b47"
+    },
+    "wide-3/seed-44/selected.pt": {
+      "bytes": 4877998,
+      "sha256": "859ae823c73233215abcc0445eeed0c2e6fb1b68cd050e7eb6d6000fa93798ea"
+    },
+    "wide-3/seed-44/supervised/selected.pt": {
+      "bytes": 4877998,
+      "sha256": "859ae823c73233215abcc0445eeed0c2e6fb1b68cd050e7eb6d6000fa93798ea"
+    }
+  }
+}

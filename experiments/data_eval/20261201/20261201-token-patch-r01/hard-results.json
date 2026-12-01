@@ -1,0 +1,98 @@
+{
+  "42": {
+    "base": {
+      "strict": 47,
+      "queries": 92,
+      "both": 1,
+      "pairs": 46
+    },
+    "old": {
+      "strict": 54,
+      "queries": 92,
+      "both": 8,
+      "pairs": 46
+    },
+    "global": {
+      "strict": 54,
+      "queries": 92,
+      "both": 8,
+      "pairs": 46
+    },
+    "pooled": {
+      "strict": 58,
+      "queries": 92,
+      "both": 12,
+      "pairs": 46
+    },
+    "local": {
+      "strict": 64,
+      "queries": 92,
+      "both": 18,
+      "pairs": 46
+    }
+  },
+  "43": {
+    "base": {
+      "strict": 47,
+      "queries": 92,
+      "both": 1,
+      "pairs": 46
+    },
+    "old": {
+      "strict": 54,
+      "queries": 92,
+      "both": 8,
+      "pairs": 46
+    },
+    "global": {
+      "strict": 54,
+      "queries": 92,
+      "both": 8,
+      "pairs": 46
+    },
+    "pooled": {
+      "strict": 59,
+      "queries": 92,
+      "both": 13,
+      "pairs": 46
+    },
+    "local": {
+      "strict": 63,
+      "queries": 92,
+      "both": 17,
+      "pairs": 46
+    }
+  },
+  "44": {
+    "base": {
+      "strict": 47,
+      "queries": 92,
+      "both": 1,
+      "pairs": 46
+    },
+    "old": {
+      "strict": 54,
+      "queries": 92,
+      "both": 8,
+      "pairs": 46
+    },
+    "global": {
+      "strict": 55,
+      "queries": 92,
+      "both": 9,
+      "pairs": 46
+    },
+    "pooled": {
+      "strict": 63,
+      "queries": 92,
+      "both": 17,
+      "pairs": 46
+    },
+    "local": {
+      "strict": 56,
+      "queries": 92,
+      "both": 10,
+      "pairs": 46
+    }
+  }
+}

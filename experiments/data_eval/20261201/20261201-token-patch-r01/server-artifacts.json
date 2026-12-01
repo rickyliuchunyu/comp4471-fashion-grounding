@@ -1,0 +1,141 @@
+{
+  "root": "/root/autodl-tmp/fashion-grounding/workspaces/data_eval/outputs/20261201-token-patch-r01",
+  "files": {
+    "choices-fp.json": {
+      "bytes": 858583,
+      "sha256": "8d621b54a081f5168caa38cdc5e2f4e5fb89a858a26cb48cdf7345f62055726e"
+    },
+    "choices-gt.json": {
+      "bytes": 363789,
+      "sha256": "437b4fe58638efb2426ff7dc76b5ac2dd3baa93dfdfb4f6b92ae37951954f3d1"
+    },
+    "choices-mhp.json": {
+      "bytes": 24422,
+      "sha256": "4432e9ff3ac72d0a3ee28462b46b4cf82608270abe47b84dacfa5610668d39df"
+    },
+    "choices-s0.json": {
+      "bytes": 553453,
+      "sha256": "a37cc7b823e4c75044253dafe84237a8aef39752f56d0a27fc302994d6a7abb6"
+    },
+    "evaluation-inputs.json": {
+      "bytes": 1290,
+      "sha256": "74ff5a3c697635da24b526ccaceb9228f9590a5ad6527fb05a6a79d34a0edcd7"
+    },
+    "hard-plan.json": {
+      "bytes": 71537,
+      "sha256": "8b92f9e2b2ab3f84320b2de9989c763dd259378ce046dc912c51ad992ffec988"
+    },
+    "hard-predictions.json": {
+      "bytes": 72183,
+      "sha256": "20bdd393162f962876829b34f4790b2bead60d15b71df89ed5c6da8bb13e0e97"
+    },
+    "seed-42/global.pt": {
+      "bytes": 396537,
+      "sha256": "c8aa7c5b5044b8d732dbfe1ac1fa2cd384d626fcdd9085a3b785742c488effb9"
+    },
+    "seed-42/local.pt": {
+      "bytes": 396526,
+      "sha256": "5535b5f9467eeddbe3984b1b19ac6fc21a8b7194ba84deb8de1dd08e78902692"
+    },
+    "seed-42/pooled.pt": {
+      "bytes": 396537,
+      "sha256": "803499f5863b96105b7b5700c1d4e449141509710b7af8e9f07a2420b166537e"
+    },
+    "seed-43/global.pt": {
+      "bytes": 396537,
+      "sha256": "ec1c11ffe127d7af4417ac0f704888cd017a8c7ad5ba6432f3583f2d4bd58158"
+    },
+    "seed-43/local.pt": {
+      "bytes": 396526,
+      "sha256": "8b44eba739e8f581ef6620fa2e830971f6b54d235612bec01448dc06b66dd389"
+    },
+    "seed-43/pooled.pt": {
+      "bytes": 396537,
+      "sha256": "4650616c3f6bb6071cd5033ffa7ea359fdb3e6c09edabe7e2e46957ed86f9550"
+    },
+    "seed-44/global.pt": {
+      "bytes": 396537,
+      "sha256": "42a4f322ccecfb7980d1ad25a84a640f7e0c928baa4c2c98a796ebc59c9ee7c2"
+    },
+    "seed-44/local.pt": {
+      "bytes": 396526,
+      "sha256": "23045ee7b076c9c80ad85056b10484659bd08d6cadd62709ca16aa1d358eae11"
+    },
+    "seed-44/pooled.pt": {
+      "bytes": 396537,
+      "sha256": "de446cb302763a5e90954e92f8f8d935fbff0a8bcde5ebac78e1fe6e78fdc98e"
+    },
+    "sentence-control/seed-42/sentence.pt": {
+      "bytes": 396879,
+      "sha256": "ea0fef3ea2b3cbb92d2ad604ec894d74e282daf4d99cfae4c35cd620f9f9aece"
+    },
+    "sentence-control/seed-43/sentence.pt": {
+      "bytes": 396879,
+      "sha256": "4efd7210f92edf5035b71fa897c2ae3b71eebfa3c27206406cc75628e0682c77"
+    },
+    "sentence-control/seed-44/sentence.pt": {
+      "bytes": 396879,
+      "sha256": "54711078cc40683531626c5d44545a46dc87d7149af4353d5dd17510507223a2"
+    },
+    "sleeve/local-42.pt": {
+      "bytes": 396879,
+      "sha256": "5dc714a033d82deae157364e478c46ba7d8ecb2323d88b5af02551092e9b43fe"
+    },
+    "sleeve/local-43.pt": {
+      "bytes": 396879,
+      "sha256": "c238e0badb242a8ad48a5795f804f644ac14437ac8396cb49abc39d94a321d59"
+    },
+    "sleeve/local-44.pt": {
+      "bytes": 396879,
+      "sha256": "3e7b76eb7952b1be170426fb18e67a3b1cc72d0313648d472f7782f8b8a90a56"
+    },
+    "sleeve/mask_mean-42.pt": {
+      "bytes": 396923,
+      "sha256": "cae69008af60257d8a157e0375c33bead095ce6646c1746f517b2d9d7ebb9991"
+    },
+    "sleeve/mask_mean-43.pt": {
+      "bytes": 396923,
+      "sha256": "8982697cffeb67235fe6c1c4a456c97ed446eff6dac33462b669c6dddd55570b"
+    },
+    "sleeve/mask_mean-44.pt": {
+      "bytes": 396923,
+      "sha256": "5ba22fc839db0acfcbb1798696ee59ee3c5790ac045c9864ba2815497db778e3"
+    },
+    "sleeve/native_global-42.pt": {
+      "bytes": 396967,
+      "sha256": "984a5e392b48c14c695fc97f5c31c94c4eeb72e2a924b1eb1b5b8dfc765a0e52"
+    },
+    "sleeve/native_global-43.pt": {
+      "bytes": 396967,
+      "sha256": "71ecc647c4c1e6ad427fee9264eb4c45cd0b1325ab03971a0aafd9ddfaae7eb4"
+    },
+    "sleeve/native_global-44.pt": {
+      "bytes": 396967,
+      "sha256": "ad5a9c0246266b221cf84d901dc856e8ad0df9aac04b533335f2af566be67ab7"
+    },
+    "sleeve/new-pairs.json": {
+      "bytes": 51512,
+      "sha256": "3733b60b35fb7e6ee04eb2523306606a1991f24ffb0cc15af154d987a293ceda"
+    },
+    "sleeve/predictions.npz": {
+      "bytes": 23196,
+      "sha256": "b54907925d0ab2f0b064aabbee1fb613ba781c31bf5c22ad865cdd51be2aba9f"
+    },
+    "sleeve/uniform-42.pt": {
+      "bytes": 396901,
+      "sha256": "4a447028d3be1648a93207e4d09ca7f0d71bcb5c678fe9499661eb605b687f3f"
+    },
+    "sleeve/uniform-43.pt": {
+      "bytes": 396901,
+      "sha256": "6f825705e9c9bc696c7db7671fb77e41f7f23aab963f1d98d227329a260392ab"
+    },
+    "sleeve/uniform-44.pt": {
+      "bytes": 396901,
+      "sha256": "149bfba70ed87f2f568669daa587ad5c908b64643ddb6ba916eafd052d50a37e"
+    },
+    "token-patch-experiment.zip": {
+      "bytes": 11125794,
+      "sha256": "fd9218b558d4101923a6fd33a4d31c4da46c94e5ef7c7995b66c560e1a785414"
+    }
+  }
+}
